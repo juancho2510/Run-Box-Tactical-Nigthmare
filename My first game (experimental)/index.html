@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Run Box Tactical Nigthmare</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+<script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+
+</head>
+<body>
+
+<div id="ui">
+
+❤️ Vida: <span id="life">100</span> |
+🔫 Balas: <span id="ammo">30</span>/<span id="maxAmmo">30</span> |
+⏱ Tiempo: <span id="timer">0</span> |
+🎯 Kills: <span id="kills">0</span>
+
+<br><br>
+
+<button onclick="saveSlot(1)">Guardar 1</button>
+<button onclick="saveSlot(2)">Guardar 2</button>
+<button onclick="saveSlot(3)">Guardar 3</button>
+
+<button onclick="loadSlot(1)">Cargar 1</button>
+<button onclick="loadSlot(2)">Cargar 2</button>
+<button onclick="loadSlot(3)">Cargar 3</button>
+
+<div id="stats"></div>
+
+</div>
+
+<div id="dragonBar">
+<div id="dragonHP"></div>
+</div>
+
+<div id="game">
+<div id="player"></div>
+</div>
+
+<div id="minimap"></div>
+
+<py-config src="./pyscript.json"></py-config>
+<py-script src="./cerebro.py"></py-script>
+
+<script src="script.js"></script>
+
+
+</body>
+</html>
